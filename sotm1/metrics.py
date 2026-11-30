@@ -12,9 +12,12 @@ def _trapz(y, x):
     return np.trapezoid(y, x, axis=-1)
 
 
-def frame_success(iou):
+IOU_TOL = 1e-9  # identical boxes give IoU 1 - O(1e-10) in floating point
+
+
+def frame_success(iou, tol=IOU_TOL):
     o = np.asarray(iou, float)[..., None]
-    return _trapz((o >= ST).astype(float), ST) * 100.0 / ST[-1]
+    return _trapz((o + tol >= ST).astype(float), ST) * 100.0 / ST[-1]
 
 
 def frame_precision(d):
@@ -22,7 +25,7 @@ def frame_precision(d):
     return _trapz((d <= PT).astype(float), PT) * 100.0 / PT[-1]
 
 
-def success_auc(ious):
+def success_auc(ious, tol=IOU_TOL):
     o = np.asarray(ious, float)
-    curve = np.array([(o >= t).mean() for t in ST])
+    curve = np.array([(o + tol >= t).mean() for t in ST])
     return float(_trapz(curve, ST) * 100.0 / ST[-1])

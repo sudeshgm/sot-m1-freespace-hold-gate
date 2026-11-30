@@ -39,3 +39,6 @@ LOWRAY: fewer than 8 footprint cells. OCC: not LOWRAY and fewer than 25% of cell
 - Tracklet bootstrap on split B: 2000 draws, numpy `default_rng(0)` multinomial tracklet weights, fixed and hashed before the method is scored on B. Each draw recomputes every Success as a ratio of weighted per-tracklet sums; the contrast per draw is Success(method) minus the max over the tuned shortcuts in that draw. SE = standard deviation of the draws; 95% CI = 2.5 / 97.5 percentiles.
 - INFORM-stratum gain = method INFORM Success minus the max over tuned shortcuts of their INFORM Success (split B).
 - Truck / Trailer / Bus (MBPTrack): the Car-tuned MBPTrack parameters are applied unchanged; reported only.
+
+## Success threshold tolerance
+The IoU of two identical boxes evaluates to 1 - O(1e-10) in floating point for about half of the boxes, which drops them below the 1.0 threshold (a 2.5-point loss on that frame). Success therefore counts IoU >= threshold - 1e-9. Sanity check: with the tolerance set to 0, the raw tracker's all-frame Success (first frames included, Open3DSOT style) reproduces the Open3DSOT values of the dumps (M2-Track 57.21, MBPTrack 62.46); with the tolerance the first frames count exactly 100 each. Recorded in `results/tuning_shortcuts.json`.

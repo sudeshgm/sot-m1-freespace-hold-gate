@@ -50,6 +50,9 @@ def test_success_hand_computed():
     hand = (100.0 + (0.5 * 100 + 2.5) + 2.5) / 3
     assert success_auc(ious) == pytest.approx(hand)
     assert frame_success(ious).mean() == pytest.approx(hand)
+    # floating-point IoU of identical boxes counts at the 1.0 threshold
+    b = np.array([[123.4, 987.6, 1.1, 1.9, 4.6, 1.7, 2.3]])
+    assert frame_success(iou3d(b, b))[0] == pytest.approx(100.0)
 
 
 # ---------------- ray classification
