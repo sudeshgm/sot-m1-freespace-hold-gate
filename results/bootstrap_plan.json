@@ -1,0 +1,75 @@
+{
+ "n_boot": 2000,
+ "seed": 0,
+ "generator": "numpy.random.default_rng(0).multinomial(n, 1/n, 2000)",
+ "n_tracklets_B": 1896,
+ "tracklet_order": "sorted instance token",
+ "weights_sha256": "663d1187c67cf54fd12df2e119dd1d32c7ad84f645ad152ad0acfc1a725e486e",
+ "tracklet_ids_sha256": "638d1f6b7ced2728ed3bc88f3d103ec5dd2892b0ebcebe1a460056be0611595d",
+ "contrast_statistic": "per draw: Success(gate) - max over tuned S1-S7 of Success; SE = sd of draws; CI = 2.5/97.5 percentiles",
+ "trackers": {
+  "m2track": {
+   "success_B": {
+    "S1": 54.87089552238806,
+    "S2cv": 54.87089552238806,
+    "S2snap": 36.30746268656716,
+    "S3": 57.57910447761194,
+    "S4": 63.30630182421227,
+    "S5": 54.3849087893864,
+    "S6": 56.37139303482587,
+    "S7": 63.186733001658375,
+    "S4ideal": 64.24800995024876,
+    "RAW": 54.3849087893864
+   },
+   "best_shortcut": "S4",
+   "best_success_B": 63.30630182421227,
+   "se_best_shortcut_success": 0.7870409731414323,
+   "ci95_best_shortcut_success": [
+    61.73764063953171,
+    64.75963062548615
+   ]
+  },
+  "mbptrack": {
+   "success_B": {
+    "S1": 54.87089552238806,
+    "S2cv": 54.87089552238806,
+    "S2snap": 36.30746268656716,
+    "S3": 60.175538971807626,
+    "S4": 64.87155887230514,
+    "S5": 60.06616915422885,
+    "S6": 61.34004975124378,
+    "S7": 64.53441127694859,
+    "S4ideal": 65.25829187396351,
+    "RAW": 60.06616915422885
+   },
+   "best_shortcut": "S4",
+   "best_success_B": 64.87155887230514,
+   "se_best_shortcut_success": 0.7904918206103257,
+   "ci95_best_shortcut_success": [
+    63.32722866307453,
+    66.3337202866584
+   ]
+  },
+  "trackany3d": {
+   "success_B": {
+    "S1": 54.87089552238806,
+    "S2cv": 54.87089552238806,
+    "S2snap": 36.30746268656716,
+    "S3": 57.21542288557214,
+    "S4": 63.12072968490879,
+    "S5": 56.648839137645105,
+    "S6": 57.83358208955224,
+    "S7": 62.76011608623549,
+    "S4ideal": 63.89560530679934,
+    "RAW": 56.648839137645105
+   },
+   "best_shortcut": "S4",
+   "best_success_B": 63.12072968490879,
+   "se_best_shortcut_success": 0.8052297461682106,
+   "ci95_best_shortcut_success": [
+    61.512022612460925,
+    64.6090110524235
+   ]
+  }
+ }
+}
