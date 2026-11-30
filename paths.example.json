@@ -1,0 +1,13 @@
+{
+  "nuscenes_root": "/path/to/nuscenes",
+  "lidar_manifest": "/path/to/nuscenes_val_lidar_sha256.txt",
+  "meta_manifest": "/path/to/nuscenes_valonly_json_sha256.txt",
+  "dumps": {
+    "m2track/car": "/path/to/m2track_nuscenes_car.csv",
+    "mbptrack/car": "/path/to/mbptrack_nuscenes_car.csv",
+    "trackany3d/car": "/path/to/trackany3d_nuscenes_car.csv",
+    "mbptrack/truck": "/path/to/mbptrack_nuscenes_truck.csv",
+    "mbptrack/trailer": "/path/to/mbptrack_nuscenes_trailer.csv",
+    "mbptrack/bus": "/path/to/mbptrack_nuscenes_bus.csv"
+  }
+}

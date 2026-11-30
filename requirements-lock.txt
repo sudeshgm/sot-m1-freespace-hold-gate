@@ -1,0 +1,5 @@
+# Python 3.13.5
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.0.6
+pytest==9.1.1

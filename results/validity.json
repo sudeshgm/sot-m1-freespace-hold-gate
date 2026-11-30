@@ -1,0 +1,92 @@
+{
+ "lidar_manifest_sha256": "acedf44a48d60ef46cd66bcd8110922caa091779f90577ff6a3525de12f9a317",
+ "lidar_manifest_sha_ok": true,
+ "lidar_check": {
+  "lines": 6019,
+  "rc": 0,
+  "failures": []
+ },
+ "meta_check": {
+  "lines": 13,
+  "rc": 0,
+  "failures": []
+ },
+ "n_lidar_files": 6019,
+ "lidar_bytes": 4179568000,
+ "n_scenes": 150,
+ "n_keyframe_sweeps": 6019,
+ "split": {
+  "A": 75,
+  "B": 75,
+  "disjoint": true,
+  "cover": true,
+  "even_odd": true
+ },
+ "dumps": {
+  "m2track/car": {
+   "sha256": "9bb3feb1409a9e6fcb04705852ed1843a78f957a380c86783230a67c48f7a680",
+   "ope_frames": 64159,
+   "tracklets": 3660,
+   "missing_box_fields": 0,
+   "duplicate_keys": 0,
+   "keys_equal_index": true,
+   "frame0_max_abs_err_vs_gt": 8.881784197001252e-16,
+   "reinit_rows_ignored": 64159,
+   "sha256_ok": true
+  },
+  "mbptrack/car": {
+   "sha256": "c9f0cddeb793033df85d750d7d30e6ee2e234f16bf51c2a22581d6a1699c7492",
+   "ope_frames": 64159,
+   "tracklets": 3660,
+   "missing_box_fields": 0,
+   "duplicate_keys": 0,
+   "keys_equal_index": true,
+   "frame0_max_abs_err_vs_gt": 8.881784197001252e-16,
+   "reinit_rows_ignored": 64159,
+   "sha256_ok": true
+  },
+  "trackany3d/car": {
+   "sha256": "010347cb0d074dd4c8103cd83f37d1df111d9c4929630821c0f8b1ceebe5935c",
+   "ope_frames": 64159,
+   "tracklets": 3660,
+   "missing_box_fields": 0,
+   "duplicate_keys": 0,
+   "keys_equal_index": true,
+   "frame0_max_abs_err_vs_gt": 8.881784197001252e-16,
+   "reinit_rows_ignored": 64159,
+   "sha256_ok": true
+  },
+  "mbptrack/truck": {
+   "sha256": "919c0d74a7264cc7a50c2d475da2159ff758ace1032b507ba8a33bfc976969cb",
+   "ope_frames": 13587,
+   "tracklets": 608,
+   "missing_box_fields": 0,
+   "duplicate_keys": 0,
+   "keys_equal_index": true,
+   "frame0_max_abs_err_vs_gt": 8.881784197001252e-16,
+   "reinit_rows_ignored": 13587
+  },
+  "mbptrack/trailer": {
+   "sha256": "738f38735ecf13f17b3a07da4a7ba64ff0a7cf4937d7fdbfc7d24b5ad77985f2",
+   "ope_frames": 3352,
+   "tracklets": 152,
+   "missing_box_fields": 0,
+   "duplicate_keys": 0,
+   "keys_equal_index": true,
+   "frame0_max_abs_err_vs_gt": 8.881784197001252e-16,
+   "reinit_rows_ignored": 3352
+  },
+  "mbptrack/bus": {
+   "sha256": "81b17e9c5e3d9aaac69e9ce140bb97c6f69af984181be37002b1cc034f2f1a2c",
+   "ope_frames": 2953,
+   "tracklets": 120,
+   "missing_box_fields": 0,
+   "duplicate_keys": 0,
+   "keys_equal_index": true,
+   "frame0_max_abs_err_vs_gt": 8.881784197001252e-16,
+   "reinit_rows_ignored": 2953
+  }
+ },
+ "car_keys_identical": true,
+ "PASS": true
+}
