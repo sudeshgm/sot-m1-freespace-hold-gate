@@ -1,0 +1,11 @@
+data/
+*.bin
+*.pcd
+*.npy
+*.pkl
+outputs/
+*.zip
+*.csv
+__pycache__/
+*.pyc
+.pytest_cache/
